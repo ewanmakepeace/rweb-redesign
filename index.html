@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="R-WEB Wellsite Operational Intelligence — homepage redesign staging preview.">
+<title>R-WEB — Wellsite Operational Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E191E}
+*{box-sizing:border-box}
+a{color:var(--accent-ink)}a:hover{color:#14211F}
+.dark a{color:var(--accent)}.dark a:hover{color:#FFFFFF}
+.dark a.nav-a{color:#E6ECEA}.dark a.nav-a:hover{color:var(--accent)}
+.dark a.foot-a{color:#B9C6C2}.dark a.foot-a:hover{color:#FFFFFF}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:4px}
+.dark :focus-visible{outline-color:var(--accent)}
+.btn{transition:filter .15s, background-color .15s, border-color .15s}
+.btn-primary:hover{filter:brightness(1.1)}
+.btn-ghost:hover{border-color:var(--accent) !important}
+.card-link{transition:border-color .15s, background-color .15s}
+.card-link:hover{border-color:var(--accent) !important}
+.dark .card-link:hover{background-color:#1A2B33 !important}
+input,select,textarea{font:inherit}
+h1,h2,h3,h4{text-wrap:balance}
+p{text-wrap:pretty}
+.vh:where(:not(:focus-within,:active)){position:absolute !important;clip-path:inset(50%) !important;overflow:hidden !important;width:1px !important;height:1px !important;margin:-1px !important;padding:0 !important;border:0 !important;white-space:nowrap !important}
+.skip-link{position:absolute;left:16px;top:-100px;z-index:10;background:#FFFFFF;color:#14211F !important;padding:12px 18px;border-radius:6px;font-weight:600;text-decoration:none}
+.skip-link:focus{top:12px}
+.nav-list{list-style:none;margin:0;padding:0;display:flex;gap:28px;align-items:center;font-size:0.9375rem}
+.menu-button{display:none}
+.field-error{display:none;color:#B3261E;font-size:0.875rem;margin:0}
+.field :is(input,select,textarea):user-invalid{border-color:#B3261E !important;border-width:2px !important}
+.field :user-invalid ~ .field-error{display:block}
+@media (max-width: 51.25em){
+.hide-sm{display:none !important}
+.menu-button{display:flex}
+.nav-list{display:none;position:absolute;left:0;right:0;top:100%;background:#0E191E;border-bottom:1px solid #22322F;padding:8px 24px 20px;flex-direction:column;align-items:stretch;gap:0;z-index:5}
+.nav-list.open{display:flex;box-shadow:0 16px 32px rgba(0,0,0,0.45)}
+.nav-list a.nav-a{display:block;padding:14px 0 !important;border-bottom:1px solid #22322F}
+.nav-list a.btn{display:block;margin-top:16px;text-align:center}
+}
+</style>
+</head>
+<body>
+<div style="--accent: #E8A33A; --accent-ink: #805a20; font-size-adjust: from-font; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #14211F; background: #F3F5F4; width: 100%">
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- Utility bar -->
+<div class="dark" style="background: #08110F; color: #B9C6C2; font-size: 0.8125rem; font-family: 'IBM Plex Mono', monospace">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4CC38A; display: inline-block"></span><span>24/7 support</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a class="hide-sm" href="mailto:support@r-web.com" style="text-decoration: none">support@r-web.com</a><a href="tel:+61892609777" style="text-decoration: none">+61 (0)8 9260 9777</a></div>
+</div>
+</div>
+
+<!-- Header + hero -->
+<div class="dark" style="background: #0E191E; color: #E6ECEA">
+<header style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; gap: 16px; align-items: center; justify-content: space-between; border-bottom: 1px solid #22322F; position: relative">
+<a href="#" style="text-decoration: none; color: #E6ECEA; display: flex; align-items: center; gap: 12px; padding: 6px 0">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="4" fill="none" stroke="#E8A33A" stroke-width="2"></rect><path d="M9 6 V28 M17 6 V28 M25 6 V28" stroke="#5B6F6A" stroke-width="1.5"></path><path d="M9 10 L13 14 L10 18 L15 22 L11 26" fill="none" stroke="#E8A33A" stroke-width="2"></path></svg>
+<span style="font-weight: 700; font-size: 1.375rem; letter-spacing: 0.02em">R-WEB</span>
+</a>
+<nav aria-label="Primary">
+<button type="button" class="menu-button" aria-expanded="false" aria-controls="site-menu" style="min-height: 44px; padding: 0 14px; align-items: center; gap: 8px; background: transparent; color: #E6ECEA; border: 1px solid #5B6F6A; border-radius: 6px; font-family: inherit; font-size: 0.9375rem; cursor: pointer"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 5h14M3 10h14M3 15h14"></path></svg>Menu</button>
+<ul id="site-menu" class="nav-list">
+<li><a href="#software" class="nav-a" style="text-decoration: none; padding: 12px 0">Software</a></li>
+<li><a href="#support" class="nav-a" style="text-decoration: none; padding: 12px 0">Support</a></li>
+<li><a href="#training" class="nav-a" style="text-decoration: none; padding: 12px 0">Training</a></li>
+<li><a href="#about" class="nav-a" style="text-decoration: none; padding: 12px 0">About</a></li>
+<li><a href="#contact" class="btn btn-primary" style="background: var(--accent); color: #0E191E; border: 1px solid transparent; text-decoration: none; padding: 12px 20px; border-radius: 6px; font-weight: 600">Request a demo</a></li>
+</ul>
+</nav>
+</header>
+</div>
+
+<main id="main" tabindex="-1" style="display: block">
+<div class="dark" style="background: #0E191E; color: #E6ECEA">
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 8vw, 88px) 24px clamp(56px, 8vw, 96px); display: flex; flex-wrap: wrap; gap: clamp(36px, 5vw, 56px); align-items: center">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: clamp(18px, 2.5vw, 28px)">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">Wellsite Operational Intelligence</div>
+<h1 style="margin: 0; font-size: clamp(2.5rem, 1.7778rem + 2.963vw, 4rem); line-height: 1.04; font-weight: 700; letter-spacing: -0.02em">It's all about your data.</h1>
+<p style="margin: 0; font-size: clamp(1.0625rem, 1.0023rem + 0.2469vw, 1.1875rem); line-height: 1.55; color: #B9C6C2; max-width: 34em">One quality-controlled database for every well. Operations geologists, reservoir analysts and mineralogists work from the same source while drilling, and the original data stays untouched.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" class="btn btn-primary" style="background: var(--accent); color: #0E191E; border: 1px solid transparent; text-decoration: none; padding: 15px 26px; border-radius: 6px; font-weight: 600; font-size: 1rem">Request a demo</a>
+<a href="https://www.r-web.com/_files/ugd/2c13ec_c26b3c0681fa4468ab0ca084f2219173.pdf" target="_blank" rel="noopener" class="btn btn-ghost" style="color: #E6ECEA; text-decoration: none; padding: 14px 24px; border-radius: 6px; font-weight: 500; font-size: 1rem; border: 1px solid #5B6F6A; display: flex; align-items: center; gap: 10px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"></path></svg>Corporate brochure (PDF)<span class="vh"> (opens in new tab)</span></a>
+</div>
+</div>
+
+<!-- Well log illustration -->
+<figure style="flex: 1 1 400px; min-width: 0; margin: 0; background: #0A1416; border: 1px solid #22322F; border-radius: 10px; padding: 18px; font-family: 'IBM Plex Mono', monospace">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 16px; justify-content: space-between; font-size: 0.75rem; color: #8A9B97; padding-bottom: 12px; border-bottom: 1px solid #22322F"><span>EXAMPLE WELL · ILLUSTRATIVE</span><span>MD 2,425–2,625 m</span></div>
+<svg viewBox="0 0 440 380" style="width: 100%; height: auto; display: block; margin-top: 12px" role="img" aria-label="Illustrative well log: gamma ray, lithology and pore pressure in ppg against depth; pore pressure follows the hydrostatic gradient, then builds into overpressure below about 2,540 m">
+<defs>
+<pattern id="sand" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#6E5F33"></rect><circle cx="2" cy="2" r="1" fill="#C9B06A"></circle><circle cx="6" cy="6" r="1" fill="#C9B06A"></circle></pattern>
+<pattern id="shale" width="12" height="6" patternUnits="userSpaceOnUse"><rect width="12" height="6" fill="#2F3D38"></rect><path d="M1 3h6" stroke="#5B6F6A" stroke-width="1"></path></pattern>
+</defs>
+<g font-family="IBM Plex Mono, monospace" font-size="12" fill="#8A9B97">
+<text x="0" y="12">MD m</text>
+<text x="54" y="12">GR</text><text x="54" y="26" font-size="11">0</text><text x="178" y="26" font-size="11" text-anchor="end">150 API</text>
+<text x="190" y="12">LITH</text>
+<text x="254" y="12">PRESSURE</text><text x="254" y="26" font-size="11">8</text><text x="432" y="26" font-size="11" text-anchor="end">16 ppg</text>
+<text x="0" y="78">2450</text><text x="0" y="158">2500</text><text x="0" y="238">2550</text><text x="0" y="318">2600</text>
+</g>
+<g stroke="#1E2E2B" stroke-width="1"><path d="M50 34V376M184 34V376M248 34V376M436 34V376M50 34H436"></path><path d="M50 74H436M50 154H436M50 234H436M50 314H436" stroke-dasharray="2 4"></path></g>
+<g>
+<rect x="190" y="34" width="52" height="68" fill="url(#shale)"></rect>
+<rect x="190" y="102" width="52" height="64" fill="url(#sand)"></rect>
+<rect x="190" y="166" width="52" height="40" fill="url(#shale)"></rect>
+<rect x="190" y="206" width="52" height="80" fill="url(#sand)"></rect>
+<rect x="190" y="286" width="52" height="90" fill="url(#shale)"></rect>
+</g>
+<polyline fill="none" stroke="#B3A4EE" stroke-width="1.6" points="150,34 158,46 142,60 160,74 152,88 130,98 88,106 76,118 82,132 72,146 90,160 140,168 156,180 148,194 120,204 84,212 74,226 80,240 70,254 78,268 96,280 146,290 160,304 150,320 162,336 148,352 158,366 152,376"></polyline>
+<polyline fill="none" stroke="#7D918C" stroke-width="1.4" stroke-dasharray="5 4" points="267,34 267,376"></polyline>
+<polyline fill="none" stroke="#E8A33A" stroke-width="2.2" points="267,34 267,214 274,234 290,262 320,300 350,340 372,376"></polyline>
+<g fill="#E8A33A" stroke="#0A1416" stroke-width="2"><circle cx="267" cy="126" r="5"></circle><circle cx="267" cy="150" r="5"></circle><circle cx="280" cy="244" r="5"></circle><circle cx="293" cy="266" r="5"></circle></g>
+</svg>
+<figcaption style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.75rem; color: #B9C6C2; padding-top: 12px; border-top: 1px solid #22322F; margin-top: 8px">
+<span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 18px; height: 2px; background: #B3A4EE; display: inline-block"></span>Gamma ray</span>
+<span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 18px; height: 0; border-top: 2px dashed #7D918C; display: inline-block"></span>Hydrostatic</span>
+<span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 18px; height: 2px; background: var(--accent); display: inline-block"></span>Pore pressure</span>
+<span style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: var(--accent); display: inline-block"></span>Formation pressures</span>
+</figcaption>
+</figure>
+</section>
+</div>
+
+<!-- Outcomes strip -->
+<section style="background: #FFFFFF; border-bottom: 1px solid #DDE3E1">
+<h2 class="vh">What R-WEB helps you do</h2>
+<ul style="list-style: none; max-width: 1200px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; gap: 24px 40px">
+<li style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px"><div aria-hidden="true" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67">01</div><h3 style="margin: 0; font-weight: 600; font-size: 1.0625rem">Decide while drilling</h3><div style="font-size: 0.9375rem; color: #4A5956; line-height: 1.5">Operational data turned into calls you can make at the wellsite.</div></li>
+<li style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px"><div aria-hidden="true" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67">02</div><h3 style="margin: 0; font-weight: 600; font-size: 1.0625rem">Report to stakeholders</h3><div style="font-size: 0.9375rem; color: #4A5956; line-height: 1.5">Partner and management reports from the same source of truth.</div></li>
+<li style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px"><div aria-hidden="true" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67">03</div><h3 style="margin: 0; font-weight: 600; font-size: 1.0625rem">Cut downtime and risk</h3><div style="font-size: 0.9375rem; color: #4A5956; line-height: 1.5">Fewer surprises when everyone reads the same QC'd data.</div></li>
+<li style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px"><div aria-hidden="true" style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67">04</div><h3 style="margin: 0; font-weight: 600; font-size: 1.0625rem">Plan the next well better</h3><div style="font-size: 0.9375rem; color: #4A5956; line-height: 1.5">Offset well history that's searchable, not buried in spreadsheets.</div></li>
+</ul>
+</section>
+
+<!-- Software -->
+<section id="software" style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 9vw, 104px) 24px clamp(56px, 8vw, 96px); display: flex; flex-direction: column; gap: clamp(28px, 4vw, 44px)">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-ink)">The software</div>
+<h2 style="margin: 0; font-size: clamp(1.875rem, 1.5139rem + 1.4815vw, 2.625rem); line-height: 1.1; letter-spacing: -0.01em">R-WEB Enterprise holds the well. Everything else reads from it.</h2>
+</div>
+
+<!-- Featured: Enterprise -->
+<article class="dark" style="background: #0E191E; color: #E6ECEA; border-radius: 12px; padding: clamp(24px, 4vw, 40px); display: flex; flex-wrap: wrap; gap: 32px 56px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: var(--accent); letter-spacing: 0.1em; text-transform: uppercase">For the wellsite &amp; operations geologist</div>
+<h3 style="margin: 0; font-size: clamp(1.625rem, 1.3843rem + 0.9877vw, 2.125rem)">R-WEB Enterprise</h3>
+<p style="margin: 0; font-size: 1.0625rem; line-height: 1.6; color: #B9C6C2">The central hub. Every geological and operational record for every well, in one quality-controlled database, ready for analysis on demand. Standardised report templates get daily and final reports to the office in a few clicks.</p>
+<a href="#" style="font-weight: 600; font-size: 1rem; text-decoration: none; padding: 10px 0">Explore R-WEB Enterprise →</a>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #8A9B97; letter-spacing: 0.1em">14 MODULES, ONE PACKAGE</div>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem">
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Well Details</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Bit Data</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Cuttings</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">R-SWC</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">P-SWC</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Coring</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">6 AM (DGR)</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Logging</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Pressures</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">LWD</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Lessons</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Reporting</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">GeoMin</li>
+<li style="border: 1px solid #2B3D3A; border-radius: 4px; padding: 7px 10px">Time v Depth</li>
+</ul>
+</div>
+</article>
+
+<div style="display: flex; flex-direction: column; gap: 18px; margin-top: 8px">
+<h3 style="margin: 0; font-size: 1.25rem">Companion software and integrations</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3E1; border-radius: 12px; padding: clamp(24px, 3vw, 32px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#14211F" stroke-width="1.8"><path d="M6 34V6M6 34h28"></path><path d="M10 10l8 8 6 4 8 10" stroke="#805a20"></path><circle cx="18" cy="18" r="2.2" fill="#805a20" stroke="none"></circle><circle cx="24" cy="22" r="2.2" fill="#805a20" stroke="none"></circle></svg>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.6875rem; color: #4A5956; background: #EEF1F0; border-radius: 4px; padding: 5px 8px">R-WEB · SEPARATE INSTALL</span>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67; letter-spacing: 0.1em; text-transform: uppercase">For the reservoir analyst</div>
+<h4 style="margin: 0; font-size: 1.5rem">Pressure Explorer</h4>
+<p style="margin: 0; font-size: 1rem; line-height: 1.6; color: #4A5956">Multi-well pressure interpretation. Identify fluid types fast, interpret fluid contacts, and build field-wide views from a single multi-well graphic.</p>
+<a href="#" style="margin-top: auto; font-weight: 600; font-size: 0.9375rem; text-decoration: none; padding: 10px 0">Pressure Explorer →</a>
+</article>
+
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3E1; border-radius: 12px; padding: clamp(24px, 3vw, 32px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#14211F" stroke-width="1.8"><path d="M20 4l14 8v16l-14 8-14-8V12z"></path><path d="M20 4v32M6 12l28 16M34 12L6 28" stroke="#805a20"></path></svg>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.6875rem; color: #4A5956; background: #EEF1F0; border-radius: 4px; padding: 5px 8px">SERVICE BY ANA-MIN</span>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67; letter-spacing: 0.1em; text-transform: uppercase">For the mineralogy specialist</div>
+<h4 style="margin: 0; font-size: 1.5rem">GeoMin</h4>
+<p style="margin: 0; font-size: 1rem; line-height: 1.6; color: #4A5956">Ana-min's wellsite mineralogy service: total organic carbon, thermal maturity, aromatics and alkanes. The results load straight into R-WEB Enterprise and its daily reports.</p>
+<a href="#" style="margin-top: auto; font-weight: 600; font-size: 0.9375rem; text-decoration: none; padding: 10px 0">GeoMin →</a>
+</article>
+
+<article style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3E1; border-radius: 12px; padding: clamp(24px, 3vw, 32px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="#14211F" stroke-width="1.8"><rect x="5" y="4" width="12" height="32" rx="1"></rect><rect x="23" y="4" width="12" height="32" rx="1"></rect><path d="M17 20h6M20 17l3 3-3 3" stroke="#805a20"></path></svg>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.6875rem; color: #4A5956; background: #EEF1F0; border-radius: 4px; padding: 5px 8px">BUILT WITH ALT</span>
+</div>
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67; letter-spacing: 0.1em; text-transform: uppercase">For composite well logs</div>
+<h4 style="margin: 0; font-size: 1.5rem">WellCAD Link</h4>
+<p style="margin: 0; font-size: 1rem; line-height: 1.6; color: #4A5956">Built with ALT, the makers of WellCAD. A wizard brings all your R-WEB well data into WellCAD, so composite logs stop being a re-keying job.</p>
+<a href="#" style="margin-top: auto; font-weight: 600; font-size: 0.9375rem; text-decoration: none; padding: 10px 0">WellCAD Link →</a>
+</article>
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" style="background: #FFFFFF; border-top: 1px solid #DDE3E1; border-bottom: 1px solid #DDE3E1">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) 24px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-ink)">Who builds it</div>
+<h2 style="margin: 0; font-size: clamp(1.875rem, 1.5139rem + 1.4815vw, 2.625rem); line-height: 1.1; letter-spacing: -0.01em">Built by geologists still working in the industry.</h2>
+<p style="margin: 0; font-size: 1.0625rem; line-height: 1.65; color: #4A5956">R-WEB's founders are operations geologists, wellsite geologists and pore pressure engineers, still active in Australia and internationally. The software is developed in Perth.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px">
+<a href="#" style="font-weight: 600; font-size: 1rem; text-decoration: none; padding: 10px 0">Meet the team →</a>
+<a href="https://www.youtube.com/watch?v=8X63jMtRJw0" target="_blank" rel="noopener" style="font-weight: 600; font-size: 1rem; text-decoration: none; padding: 10px 0; display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="9" r="7.5"></circle><path d="M7.5 6v6l4.5-3z" fill="currentColor"></path></svg>Watch the corporate video<span class="vh"> (opens in new tab)</span></a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px">
+<div style="flex: 1 1 200px; border: 1px solid #DDE3E1; border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 6px; background: #F3F5F4"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67">HEAD OFFICE</div><div style="font-size: 1.5rem; font-weight: 700">Perth</div><div style="font-size: 0.875rem; color: #4A5956; line-height: 1.5">Suite 22, 18 Stirling Hwy<br>Nedlands WA 6009</div></div>
+<div style="flex: 1 1 200px; border: 1px solid #DDE3E1; border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 6px; background: #F3F5F4"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #5B6B67">REGIONAL OFFICE</div><div style="font-size: 1.5rem; font-weight: 700">Jakarta</div><div style="font-size: 0.875rem; color: #4A5956; line-height: 1.5">[CONFIRM STILL ACTIVE + ADDRESS]</div></div>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<blockquote style="margin: 0; background: #0E191E; color: #E6ECEA; border-radius: 12px; padding: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; gap: 18px">
+<svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true" fill="#E8A33A"><path d="M0 24V13C0 5 4 1 12 0v5c-4 1-6 3-6 7h6v12zM18 24V13c0-8 4-12 12-13v5c-4 1-6 3-6 7h6v12z"></path></svg>
+<p style="margin: 0; font-size: clamp(1.1875rem, 1.0671rem + 0.4938vw, 1.4375rem); line-height: 1.45">The amazing part was we nearly walked away from a major oil discovery, which ultimately flowed 9000 BOPD.</p>
+<p style="margin: 0; font-size: 0.9375rem; line-height: 1.6; color: #B9C6C2">Wireline read a water gradient. R-WEB's pressure analysis showed oil, in a low-resistivity pay zone.</p>
+<footer style="font-size: 0.875rem; color: #8A9B97; display: flex; flex-direction: column; gap: 2px"><span style="color: #E6ECEA; font-weight: 600">Glen Johnson</span><span>Operations Geologist</span></footer>
+</blockquote>
+<blockquote style="margin: 0; border: 1px solid #DDE3E1; border-radius: 12px; padding: 24px 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 1.0625rem; line-height: 1.5">"…an excellent repository for geological operations type data."</p>
+<footer style="font-size: 0.875rem; color: #5B6B67">David Pattrick, Geoscience Operations Manager, ConocoPhillips Indonesia</footer>
+</blockquote>
+<a href="#" style="font-weight: 600; font-size: 0.9375rem; text-decoration: none; padding: 8px 0">More from our clients →</a>
+</div>
+</div>
+</section>
+
+<!-- Support -->
+<section id="support" class="dark" style="background: #0E191E; color: #E6ECEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) 24px; display: flex; flex-wrap: wrap; gap: 40px 72px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent)">Support &amp; training</div>
+<h2 style="margin: 0; font-size: clamp(1.875rem, 1.5139rem + 1.4815vw, 2.625rem); line-height: 1.1">Rigs don't keep office hours. Neither do we.</h2>
+<p style="margin: 0; font-size: 1.0625rem; line-height: 1.65; color: #B9C6C2">24/7 technical support for every customer. Urgent issue at the wellsite? Call. Everything else, log a request and we'll pick it up.</p>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<a href="tel:+61892609777" class="card-link" style="text-decoration: none; background: #15232A; border: 1px solid #2B3D3A; border-radius: 10px; padding: 22px 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #8A9B97; letter-spacing: 0.1em">URGENT · 24/7</span><span style="font-size: clamp(1.5rem, 1.3194rem + 0.7407vw, 1.875rem); font-weight: 700; color: #E6ECEA">+61 (0)8 9260 9777</span></a>
+<a href="#" class="card-link" style="text-decoration: none; background: #15232A; border: 1px solid #2B3D3A; border-radius: 10px; padding: 20px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 1.125rem; font-weight: 600; color: #E6ECEA">Log a support request</span><span style="font-size: 0.875rem; color: #8A9B97">Non-urgent issues and questions</span></span><span aria-hidden="true" style="color: #E6ECEA">→</span></a>
+<a href="#" class="card-link" style="text-decoration: none; background: #15232A; border: 1px solid #2B3D3A; border-radius: 10px; padding: 20px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 1.125rem; font-weight: 600; color: #E6ECEA">Downloads</span><span style="font-size: 0.875rem; color: #8A9B97">R-WEB Enterprise and Pressure Explorer installers</span></span><span aria-hidden="true" style="color: #E6ECEA">→</span></a>
+<a href="#" id="training" class="card-link" style="text-decoration: none; background: #15232A; border: 1px solid #2B3D3A; border-radius: 10px; padding: 20px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px"><span style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 1.125rem; font-weight: 600; color: #E6ECEA">Training</span><span style="font-size: 0.875rem; color: #8A9B97">Get new geologists productive on R-WEB</span></span><span aria-hidden="true" style="color: #E6ECEA">→</span></a>
+</div>
+</div>
+</section>
+
+<!-- Contact / demo form -->
+<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 8vw, 96px) 24px; display: flex; flex-wrap: wrap; gap: 40px 72px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-ink)">Request a demo</div>
+<h2 style="margin: 0; font-size: clamp(1.875rem, 1.5139rem + 1.4815vw, 2.625rem); line-height: 1.1; letter-spacing: -0.01em">See R-WEB with one of our geologists.</h2>
+<p style="margin: 0; font-size: 1.0625rem; line-height: 1.6; color: #4A5956">Tell us what you drill and which tools you're interested in. We'll set up a walkthrough.</p>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.9375rem; color: #4A5956; line-height: 1.6; padding-top: 8px; border-top: 1px solid #DDE3E1">
+<span>Suite 22, 18 Stirling Hwy, Nedlands WA 6009, Australia</span>
+<a href="tel:+61892609777" style="text-decoration: none; padding: 4px 0">+61 (0)8 9260 9777</a>
+</div>
+</div>
+<form id="demo-form" action="#" method="post" style="flex: 1 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3E1; border-radius: 12px; padding: clamp(24px, 3vw, 36px); display: flex; flex-wrap: wrap; gap: 18px 16px">
+<p style="flex: 1 1 100%; margin: 0; font-size: 0.875rem; color: #4A5956">Fields marked <span aria-hidden="true">*</span><span class="vh">with an asterisk</span> are required.</p>
+<div class="field" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px"><label for="f-name" style="font-size: 0.875rem; font-weight: 500">Name <span aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" required autocomplete="name" style="height: 46px; border: 1px solid #767676; border-radius: 6px; padding: 0 12px; font-size: 1rem; background: #FFFFFF; color: #14211F"><p class="field-error"><span aria-hidden="true">⚠ </span>Error: enter your name.</p></div>
+<div class="field" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px"><label for="f-company" style="font-size: 0.875rem; font-weight: 500">Company</label><input id="f-company" name="company" type="text" autocomplete="organization" style="height: 46px; border: 1px solid #767676; border-radius: 6px; padding: 0 12px; font-size: 1rem; background: #FFFFFF; color: #14211F"></div>
+<div class="field" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px"><label for="f-email" style="font-size: 0.875rem; font-weight: 500">Work email <span aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" required autocorrect="off" autocapitalize="none" spellcheck="false" autocomplete="email" style="height: 46px; border: 1px solid #767676; border-radius: 6px; padding: 0 12px; font-size: 1rem; background: #FFFFFF; color: #14211F"><p class="field-error"><span aria-hidden="true">⚠ </span>Error: enter a work email, like name@company.com.</p></div>
+<div class="field" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px"><label for="f-product" style="font-size: 0.875rem; font-weight: 500">Interested in</label><select id="f-product" name="interest" style="height: 46px; border: 1px solid #767676; border-radius: 6px; padding: 0 10px; font-size: 1rem; background: #FFFFFF; color: #14211F"><option>R-WEB Enterprise</option><option>Pressure Explorer</option><option>GeoMin data in R-WEB</option><option>WellCAD Link</option><option>Not sure yet</option></select></div>
+<div class="field" style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px"><label for="f-msg" style="font-size: 0.875rem; font-weight: 500">What are you working on? <span style="color: #5B6B67; font-weight: 400">(optional)</span></label><textarea id="f-msg" name="message" rows="4" style="border: 1px solid #767676; border-radius: 6px; padding: 10px 12px; font-size: 1rem; resize: vertical; background: #FFFFFF; color: #14211F"></textarea></div>
+<button type="submit" class="btn btn-primary" style="background: var(--accent); color: #0E191E; border: 1px solid transparent; padding: 15px 28px; border-radius: 6px; font-weight: 600; font-size: 1rem; cursor: pointer; font-family: inherit">Request a demo</button>
+<p id="demo-status" role="status" aria-live="polite" style="display: none; flex: 1 1 100%; margin: 0; padding: 12px 14px; border-radius: 6px; background: #EEF6F1; border: 1px solid #2A6B4C; color: #14211F; font-size: 0.9375rem"></p>
+</form>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="dark" style="background: #08110F; color: #8A9B97; font-size: 0.875rem">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: flex; flex-wrap: wrap; gap: 36px 64px">
+<div style="flex: 2 1 260px; display: flex; flex-direction: column; gap: 12px"><span style="font-weight: 700; font-size: 1.25rem; color: #E6ECEA">R-WEB</span><span style="max-width: 300px; line-height: 1.6">Wellsite operational intelligence for upstream oil and gas. Developed in Perth, Western Australia.</span></div>
+<div style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0 0 2px; color: #E6ECEA; font-weight: 600; font-size: 0.875rem">Software</h2><a href="#" class="foot-a" style="text-decoration: none">R-WEB Enterprise</a><a href="#" class="foot-a" style="text-decoration: none">Pressure Explorer</a><a href="#" class="foot-a" style="text-decoration: none">GeoMin</a><a href="#" class="foot-a" style="text-decoration: none">WellCAD Link</a></div>
+<div style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0 0 2px; color: #E6ECEA; font-weight: 600; font-size: 0.875rem">Support</h2><a href="#" class="foot-a" style="text-decoration: none">Log a request</a><a href="#" class="foot-a" style="text-decoration: none">Downloads</a><a href="#" class="foot-a" style="text-decoration: none">Training</a><a href="mailto:support@r-web.com" class="foot-a" style="text-decoration: none">support@r-web.com</a></div>
+<div style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 10px"><h2 style="margin: 0 0 2px; color: #E6ECEA; font-weight: 600; font-size: 0.875rem">Company</h2><a href="#" class="foot-a" style="text-decoration: none">About</a><a href="#" class="foot-a" style="text-decoration: none">Team</a><a href="#" class="foot-a" style="text-decoration: none">Testimonials</a><a href="https://www.linkedin.com/company/1881771" target="_blank" rel="noopener" class="foot-a" style="text-decoration: none">LinkedIn<span class="vh"> (opens in new tab)</span></a><a href="https://www.youtube.com/channel/UCAn_0TtWkZ8yXkaDhTkXDnQ" target="_blank" rel="noopener" class="foot-a" style="text-decoration: none">YouTube<span class="vh"> (opens in new tab)</span></a></div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #1E2E2B; font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem">© 2026 R-WEB Australia</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  var btn = document.querySelector('.menu-button');
+  var menu = document.getElementById('site-menu');
+  if (btn && menu) {
+    var setOpen = function (open) {
+      menu.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    btn.addEventListener('click', function () {
+      setOpen(!menu.classList.contains('open'));
+    });
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('open')) {
+        setOpen(false);
+        btn.focus();
+      }
+    });
+  }
+  var form = document.getElementById('demo-form');
+  var status = document.getElementById('demo-status');
+  if (form && status) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      var name = (form.elements.name && form.elements.name.value || '').trim();
+      status.textContent = (name ? 'Thanks, ' + name + '. ' : '') + 'Demo request recorded (staging preview — no email was sent).';
+      status.style.display = 'block';
+      form.reset();
+    });
+  }
+})();
+</script>
+</body>
+</html>
